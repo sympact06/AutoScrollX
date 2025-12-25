@@ -1,6 +1,19 @@
 [package]
-name = "AutoScrollX"
+name = "autoscrollx"
 version = "0.1.0"
-edition = "2024"
+edition = "2021"
+authors = ["Olivier Flentge", "Sympact06"]
+license = "MIT"
+description = "X11 autoscroll tool with Windows-like middle-click behavior"
+repository = "https://github.com/sympact06/autoscrollx"
+keywords = ["x11", "autoscroll", "linux", "xinput"]
+categories = ["gui"]
 
 [dependencies]
+x11rb = { version = "0.13", features = ["xtest", "xinput"] }
+cairo-rs = "0.20"
+clap = { version = "4.5", features = ["derive"] }
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+anyhow = "1.0"
+signal-hook = "0.3"
